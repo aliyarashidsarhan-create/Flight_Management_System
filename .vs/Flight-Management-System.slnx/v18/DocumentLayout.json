@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aliya\\OneDrive\\Desktop\\back\\Flight-Management-System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2539F824-2B23-4EAA-ABF5-689545E3E91B}|Flight-Management-System\\Flight-Management-System.csproj|c:\\users\\aliya\\onedrive\\desktop\\back\\flight-management-system\\flight-management-system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2539F824-2B23-4EAA-ABF5-689545E3E91B}|Flight-Management-System\\Flight-Management-System.csproj|solutionrelative:flight-management-system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2539F824-2B23-4EAA-ABF5-689545E3E91B}|Flight-Management-System\\Flight-Management-System.csproj|c:\\users\\aliya\\onedrive\\desktop\\back\\flight-management-system\\flight-management-system\\flightcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2539F824-2B23-4EAA-ABF5-689545E3E91B}|Flight-Management-System\\Flight-Management-System.csproj|solutionrelative:flight-management-system\\flightcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2539F824-2B23-4EAA-ABF5-689545E3E91B}|Flight-Management-System\\Flight-Management-System.csproj|c:\\users\\aliya\\onedrive\\desktop\\back\\flight-management-system\\flight-management-system\\module\\pilot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2539F824-2B23-4EAA-ABF5-689545E3E91B}|Flight-Management-System\\Flight-Management-System.csproj|solutionrelative:flight-management-system\\module\\pilot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2539F824-2B23-4EAA-ABF5-689545E3E91B}|Flight-Management-System\\Flight-Management-System.csproj|c:\\users\\aliya\\onedrive\\desktop\\back\\flight-management-system\\flight-management-system\\module\\passenger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2539F824-2B23-4EAA-ABF5-689545E3E91B}|Flight-Management-System\\Flight-Management-System.csproj|solutionrelative:flight-management-system\\module\\passenger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2539F824-2B23-4EAA-ABF5-689545E3E91B}|Flight-Management-System\\Flight-Management-System.csproj|c:\\users\\aliya\\onedrive\\desktop\\back\\flight-management-system\\flight-management-system\\module\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2539F824-2B23-4EAA-ABF5-689545E3E91B}|Flight-Management-System\\Flight-Management-System.csproj|solutionrelative:flight-management-system\\module\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2539F824-2B23-4EAA-ABF5-689545E3E91B}|Flight-Management-System\\Flight-Management-System.csproj|c:\\users\\aliya\\onedrive\\desktop\\back\\flight-management-system\\flight-management-system\\module\\aircraft.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2539F824-2B23-4EAA-ABF5-689545E3E91B}|Flight-Management-System\\Flight-Management-System.csproj|solutionrelative:flight-management-system\\module\\aircraft.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2539F824-2B23-4EAA-ABF5-689545E3E91B}|Flight-Management-System\\Flight-Management-System.csproj|c:\\users\\aliya\\onedrive\\desktop\\back\\flight-management-system\\flight-management-system\\module\\flight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2539F824-2B23-4EAA-ABF5-689545E3E91B}|Flight-Management-System\\Flight-Management-System.csproj|solutionrelative:flight-management-system\\module\\flight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Users\\aliya\\OneDrive\\Desktop\\back\\Flight-Management-System\\Flight-Management-System\\Module\\Booking.cs",
+              "RelativeDocumentMoniker": "Flight-Management-System\\Module\\Booking.cs",
+              "ToolTip": "C:\\Users\\aliya\\OneDrive\\Desktop\\back\\Flight-Management-System\\Flight-Management-System\\Module\\Booking.cs",
+              "RelativeToolTip": "Flight-Management-System\\Module\\Booking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T10:10:44.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Passenger.cs",
+              "DocumentMoniker": "C:\\Users\\aliya\\OneDrive\\Desktop\\back\\Flight-Management-System\\Flight-Management-System\\Module\\Passenger.cs",
+              "RelativeDocumentMoniker": "Flight-Management-System\\Module\\Passenger.cs",
+              "ToolTip": "C:\\Users\\aliya\\OneDrive\\Desktop\\back\\Flight-Management-System\\Flight-Management-System\\Module\\Passenger.cs",
+              "RelativeToolTip": "Flight-Management-System\\Module\\Passenger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T10:09:44.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Pilot.cs",
+              "DocumentMoniker": "C:\\Users\\aliya\\OneDrive\\Desktop\\back\\Flight-Management-System\\Flight-Management-System\\Module\\Pilot.cs",
+              "RelativeDocumentMoniker": "Flight-Management-System\\Module\\Pilot.cs",
+              "ToolTip": "C:\\Users\\aliya\\OneDrive\\Desktop\\back\\Flight-Management-System\\Flight-Management-System\\Module\\Pilot.cs",
+              "RelativeToolTip": "Flight-Management-System\\Module\\Pilot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T10:09:58.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FlightContext.cs",
+              "DocumentMoniker": "C:\\Users\\aliya\\OneDrive\\Desktop\\back\\Flight-Management-System\\Flight-Management-System\\FlightContext.cs",
+              "RelativeDocumentMoniker": "Flight-Management-System\\FlightContext.cs",
+              "ToolTip": "C:\\Users\\aliya\\OneDrive\\Desktop\\back\\Flight-Management-System\\Flight-Management-System\\FlightContext.cs",
+              "RelativeToolTip": "Flight-Management-System\\FlightContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T10:45:41.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\aliya\\OneDrive\\Desktop\\back\\Flight-Management-System\\Flight-Management-System\\Program.cs",
+              "RelativeDocumentMoniker": "Flight-Management-System\\Program.cs",
+              "ToolTip": "C:\\Users\\aliya\\OneDrive\\Desktop\\back\\Flight-Management-System\\Flight-Management-System\\Program.cs",
+              "RelativeToolTip": "Flight-Management-System\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T10:08:16.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Aircraft.cs",
+              "DocumentMoniker": "C:\\Users\\aliya\\OneDrive\\Desktop\\back\\Flight-Management-System\\Flight-Management-System\\Module\\Aircraft.cs",
+              "RelativeDocumentMoniker": "Flight-Management-System\\Module\\Aircraft.cs",
+              "ToolTip": "C:\\Users\\aliya\\OneDrive\\Desktop\\back\\Flight-Management-System\\Flight-Management-System\\Module\\Aircraft.cs",
+              "RelativeToolTip": "Flight-Management-System\\Module\\Aircraft.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T10:10:13.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Flight.cs",
+              "DocumentMoniker": "C:\\Users\\aliya\\OneDrive\\Desktop\\back\\Flight-Management-System\\Flight-Management-System\\Module\\Flight.cs",
+              "RelativeDocumentMoniker": "Flight-Management-System\\Module\\Flight.cs",
+              "ToolTip": "C:\\Users\\aliya\\OneDrive\\Desktop\\back\\Flight-Management-System\\Flight-Management-System\\Module\\Flight.cs",
+              "RelativeToolTip": "Flight-Management-System\\Module\\Flight.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T10:10:30.953Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
