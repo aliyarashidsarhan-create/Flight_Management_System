@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Flight-Management-System")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3e45d1ef0c1fbaa4f4163a6942746151b57354e7")]
 [assembly: System.Reflection.AssemblyProductAttribute("Flight-Management-System")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Flight-Management-System")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
