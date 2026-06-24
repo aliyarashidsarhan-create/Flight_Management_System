@@ -13,6 +13,7 @@ namespace Flight_Management_System.Module
         public int aircraftId { get; set; }  // Selected from aircraft list
         public int pilotId { get; set; }// Selected from pilot list
         public string origin { get; set; }//user input
+        public int flightDuration { get; set; }      // User input (hours)
         public string destination { get; set; }//user input
         public string departureDate { get; set; }//user input
         public string departureTime { get; set; }//user input

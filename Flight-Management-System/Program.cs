@@ -102,7 +102,7 @@ namespace Flight_Management_System
                 pilotPhone=pilotPhone,
                 licenseNumber=pilotLicense,
                 flightHours=0,
-                isAvailable=true
+                isAvailable=false
 
             });
             Console.WriteLine($"Pilot Added Succesfuly with Id:{pilotId}");
@@ -116,7 +116,7 @@ namespace Flight_Management_System
             foreach(Flight F in context.Flights)
             {
                 Console.WriteLine($"FId: {F.flightId }|Fcode :{F.flightCode} | aircraftId :{F.aircraftId}",
-                                   $"pilotId:{F.pilotId} | origin:{F.origin}| destination:{F.destination}",
+                                   $"pilotId:{F.pilotId} | origin:{F.origin}|deuration{F.flightDuration}| destination:{F.destination}",
                                    $"DepDate:{F.departureDate}|DepTime:{F.departureTime} price:{F.ticketPrice}",
                                    $"available:{F.availableSeats} |status:{F.status}");
             }
@@ -167,6 +167,9 @@ namespace Flight_Management_System
             Console.WriteLine(" Departure airport city ");
             string origin=Console.ReadLine();
 
+            Console.Write("Flight Duration (hours): ");
+            int duration = int.Parse(Console.ReadLine());
+
             Console.WriteLine(" Arrival airport city  ");
             string destination = Console.ReadLine();
 
@@ -193,6 +196,7 @@ namespace Flight_Management_System
                 aircraftId=aircraftId,
                 pilotId=pilotId,
                 origin=origin,
+                flightDuration=duration,
                 destination=destination,
                 departureDate=departDate,
                 departureTime=departTime,
@@ -209,23 +213,80 @@ namespace Flight_Management_System
         public static void BookFlight()
         {
             Console.WriteLine("\n=== Book a Flight ===");
-
+           
             Console.WriteLine("Enter Passenger Id");
             int passengerId=int.Parse(Console.ReadLine());
 
+            Console.WriteLine("Select Destination");
+            string destination=Console.ReadLine();
 
+            //search for flight
+            List<Flight> flights = context.Flights
+                .Where(f=>f.destination==destination && f.availableSeats>0 && f.status== "ScheduleFlight()")
+                .ToList();
+
+            //show flight
+            Console.WriteLine("Available flight");
+            foreach(Flight f in flights)
+            {
+                Console.WriteLine($"FlightId :{f.flightId} code:{f.flightCode} departure:{f.departureDate}");
+             }
+            Console.WriteLine("Enter Flight Id");
+            int flightId = int.Parse(Console.ReadLine());
+
+            //get flight
+            Flight selectFlight=context.Flights.FirstOrDefault(f => f.flightId == flightId);
+          
+
+            int bookingId = context.Bookings.Count + 1;
+
+            string seatNum = (selectFlight.availableSeats) + "A";
+
+            //add new booking
+            context.Bookings.Add(new Booking
+                {
+                bookingId=bookingId,
+                passengerId=passengerId,
+                flightId=flightId,
+                seatNumber=seatNum,
+                bookingDate=selectFlight.departureDate,
+                totalPrice=selectFlight.ticketPrice,
+                status="Confirmed"
+
+            });
+            selectFlight.availableSeats--;
+            Console.WriteLine($"Flight book successfuly flightId{selectFlight.flightId} |date{selectFlight.departureDate}|Time{selectFlight.departureTime}");
         }
+
 
         //  Cancel a Booking
         //------------------------------------------------
         public static void CancelBooking()
         {
+            Console.WriteLine("\n=== Cancel Booking ===");
 
+            Console.WriteLine("Enter Booking Id");
+            int bookingId=int.Parse(Console.ReadLine());
+
+            Booking selectBooking=context.Bookings.FirstOrDefault(b=>b.bookingId == bookingId);
+            if (selectBooking == null)
+            {
+                Console.WriteLine("Booking not found.");
+                return;
+            }
+            Flight flight=context.Flights
+                .FirstOrDefault(f=>f.flightId == selectBooking.bookingId);
+
+            selectBooking.status ="Cancelled";
+            flight.availableSeats++;
+
+            Console.WriteLine($"Booking {bookingId} has been Cancelled The seat is Available ");
         }
         // Depart a Flight
         //------------------------------------------------
         public static void DepartFlight()
         {
+
 
         }
 
