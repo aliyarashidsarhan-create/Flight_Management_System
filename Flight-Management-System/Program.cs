@@ -92,9 +92,7 @@ namespace Flight_Management_System
             Console.WriteLine("Enter pilot license Number");
             string pilotLicense = Console.ReadLine();
 
-            Console.WriteLine("Enter pilot flight Hours");
-            int flightHour = int.Parse(Console.ReadLine());
-
+            
             int pilotId = context.Pilots.Count + 1;
 
             context.Pilots.Add(new Pilot
@@ -103,7 +101,7 @@ namespace Flight_Management_System
                 pilotName=pilotName,
                 pilotPhone=pilotPhone,
                 licenseNumber=pilotLicense,
-                flightHours=flightHour,
+                flightHours=0,
                 isAvailable=true
 
             });
@@ -123,7 +121,132 @@ namespace Flight_Management_System
                                    $"available:{F.availableSeats} |status:{F.status}");
             }
         }
+        //Schedule Flight
+        //------------------------------------------------
+        public static void ScheduleFlight()
+        {
+            Console.WriteLine("\n=== Schedule Flight ===");
 
+            //see available Aircraft
+            foreach(Aircraft a in context.Aircrafts)
+            {
+                if(a.isOperational==true)
+                {
+                    Console.WriteLine($"ID :{a.aircraftId}|{a.model}");
+                }
+            }
+
+            Console.WriteLine("Enter Aircraft Id");
+            int aircraftId=int.Parse(Console.ReadLine());
+
+            bool result=context.Aircrafts.Any(a=> a.aircraftId == aircraftId);
+            if (result==false)
+            {
+                Console.WriteLine("Aircraft not found please insert a correct Id");
+                return;
+            }
+            
+            //see available Pilot
+            foreach(Pilot p in context.Pilots)
+            {
+                if(p.isAvailable == true) 
+                {
+                    Console.WriteLine($"Id:{p.pilotId}|Name:{p.pilotName}");
+                }
+            }
+             //select pilot
+              Console.WriteLine("Enter Pilot Id");
+              int pilotId=int.Parse(Console.ReadLine());
+
+            bool selectPilot=context.Pilots.Any(p=>p.pilotId == pilotId);
+            if(selectPilot==false) {
+                Console.WriteLine("Pilot not found please insert a correct Id");
+                return;
+                    }
+            // flight details
+            Console.WriteLine(" Departure airport city ");
+            string origin=Console.ReadLine();
+
+            Console.WriteLine(" Arrival airport city  ");
+            string destination = Console.ReadLine();
+
+            Console.WriteLine(" Scheduled departure date (e.g. 2026-07-10): ");
+            string departDate = Console.ReadLine();
+
+            Console.WriteLine("  Scheduled departure time (e.g. 10:00 AM):  ");
+            string departTime = Console.ReadLine();
+
+            Console.WriteLine("  ticket Price ");
+            decimal price =Convert.ToDecimal(Console.ReadLine());
+
+            //search for select Airaft
+            Aircraft selectAircraft=context.Aircrafts.FirstOrDefault(a=>a.aircraftId == aircraftId);
+
+            //flight id
+            int flightId = context.Flights.Count + 1;
+
+            //add flight
+            context.Flights.Add(new Flight
+            {
+                flightId = flightId,
+                flightCode="Fl-"+flightId,
+                aircraftId=aircraftId,
+                pilotId=pilotId,
+                origin=origin,
+                destination=destination,
+                departureDate=departDate,
+                departureTime=departTime,
+                ticketPrice=price,
+                availableSeats=selectAircraft.totalSeats,
+                status="Scheduled"
+            }
+                );
+            Console.WriteLine("Flight Schedule Succesfully");
+
+        }
+        // Book a Flight
+        //------------------------------------------------
+        public static void BookFlight()
+        {
+            Console.WriteLine("\n=== Book a Flight ===");
+
+            Console.WriteLine("Enter Passenger Id");
+            int passengerId=int.Parse(Console.ReadLine());
+
+
+        }
+
+        //  Cancel a Booking
+        //------------------------------------------------
+        public static void CancelBooking()
+        {
+
+        }
+        // Depart a Flight
+        //------------------------------------------------
+        public static void DepartFlight()
+        {
+
+        }
+
+        // Cancel a Flight
+        //------------------------------------------------
+        public static void CancelFlight()
+        {
+
+        }
+        //  Passenger Booking History
+        //------------------------------------------------
+        public static void PassengerBookingHistory()
+        {
+
+        }
+        // Flight Revenue & Load Factor Report
+        //------------------------------------------------
+        public static void FlightRevenueAndLoadFactorReport()
+        {
+
+        }
         static void Main(string[] args)
         {
             bool exit=false;
@@ -152,14 +275,15 @@ namespace Flight_Management_System
                 {
                     case 1: RegisterPassenger();  break;
                     case 2: AddAircraft(); break;
-                    case 3: break;
-                    case 4:break;
-                    case 5:  break;
-                    case 6: break;
-                    case 7:  break;
-                    case 8: break;
-                    case 9:  break;
-                    case 10: break;
+                    case 3: RegisterPilot(); break;
+                    case 4: ViewAllFlight(); break;
+                    case 5: ScheduleFlight(); break;
+                    case 6: BookFlight(); break;
+                    case 7: CancelBooking(); break;
+                    case 8: DepartFlight(); break;
+                    case 9: CancelFlight(); break;
+                    case 10: PassengerBookingHistory(); break;
+                    case 11: FlightRevenueAndLoadFactorReport(); break;
                     case 0: exit = true; break;
                     default: Console.WriteLine("Invalid option. Please try again."); break;
 
