@@ -286,8 +286,24 @@ namespace Flight_Management_System
         //------------------------------------------------
         public static void DepartFlight()
         {
+            Console.WriteLine("\n=== Depart Flight ===");
 
+            Console.WriteLine("Enter Flight id");
+            int flightId=int.Parse(Console.ReadLine());
 
+            //serch flight
+            Flight flight=context.Flights
+                .FirstOrDefault(f=>f.flightId == flightId);
+
+            //change status
+            flight.status = "Departed";
+
+            //search for pilot
+            Pilot pilot=context.Pilots.FirstOrDefault(p=>p.pilotId==flight.pilotId);
+
+            pilot.flightHours+=5;
+
+            Console.WriteLine("flight Depart ");
         }
 
         // Cancel a Flight
