@@ -349,7 +349,39 @@ namespace Flight_Management_System
         //------------------------------------------------
         public static void PassengerBookingHistory()
         {
+            Console.WriteLine("\n=== Passenger Booking History ===");
 
+            Console.WriteLine("Enter Passenger Id");
+            int PassengerId = int.Parse(Console.ReadLine());
+
+            //serch for bookings
+            List<Booking>bookings=context.Bookings
+                .Where(b=> b.passengerId == PassengerId).ToList();
+
+            decimal total = 0;
+            //all booking
+
+            foreach (Booking b in bookings)
+            {
+                //srech for flight
+                Flight flight = context.Flights.FirstOrDefault(f => f.flightId == b.flightId);
+                //display booking
+                Console.WriteLine($"FligtCode:{flight.flightCode}| origin:{flight.origin}|" +
+                    $"Destination:{flight.destination}|set:{b.seatNumber}|price{b.totalPrice}" +
+                    $"status:{flight.status}");
+
+                //check status 
+                if (b.status == "Confirmed")
+                {
+                    total += b.totalPrice;
+                }
+
+            }
+         
+           
+
+            //print total spent
+            Console.WriteLine($"TotalSpent{total}");
         }
         // Flight Revenue & Load Factor Report
         //------------------------------------------------
