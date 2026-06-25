@@ -301,7 +301,7 @@ namespace Flight_Management_System
             //search for pilot
             Pilot pilot=context.Pilots.FirstOrDefault(p=>p.pilotId==flight.pilotId);
 
-            pilot.flightHours+=5;
+            pilot.flightHours+=flight.flightDuration;
 
             Console.WriteLine("flight Depart ");
         }
@@ -310,6 +310,39 @@ namespace Flight_Management_System
         //------------------------------------------------
         public static void CancelFlight()
         {
+            Console.WriteLine("\n=== Cancel Flight ===");
+
+            Console.WriteLine("Enter Flight Id");
+            int flightId=int.Parse(Console.ReadLine());
+
+            //serch flight
+            Flight flight = context.Flights.FirstOrDefault
+                (f => f.flightId == flightId);
+            
+            if (flight == null)
+            {
+                Console.WriteLine("Flight not found.");
+                return;
+            }
+            //change status
+            flight.status = "Cancelled";
+
+            //serch for booking
+            List<Booking> bookings = context.Bookings
+                .Where(b => b.flightId == flightId).ToList();
+            //cancell all booking
+            foreach (Booking b in bookings)
+            {
+                b.status = "Cancelled";
+            }
+            //serch for pilot
+            Pilot pilot = context.Pilots.FirstOrDefault
+                (p => p.pilotId == flight.pilotId);
+            
+            //make pilot available
+            pilot.isAvailable = true;
+
+            Console.WriteLine($"Number of Cancelled Bookings: {bookings.Count}");
 
         }
         //  Passenger Booking History
